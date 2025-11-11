@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: structured-logging
+jsonplaceholder:
+    base-url: https://jsonplaceholder.typicode.com
+    connectionTimeout: 5000
+server:
+  port: 9000
+logging:
+  structured:
+    format:
+      console: ecs
